@@ -71,6 +71,9 @@ spec:
                     # 智能体图标。可使用表达式。例如：=URL('https://example.com/favicon.png')
                     icon:
                       type: string
+                    # 智能体封面。格式同 `icon`
+                    cover:
+                      type: string
                     # 欢迎语
                     # 其格式可通过xml标签指定，不带标签视为纯文本。
                     # 支持标签举例：
@@ -1057,6 +1060,11 @@ spec:
                                     # 配置描述，用于大模型识别
                                     description:
                                       type: string
+                                    # 连接器配置集适合的用户集
+                                    userFilters:
+                                      type: array
+                                      items:
+                                        type: string
                                     # 参数列表
                                     parameters:
                                       type: array
